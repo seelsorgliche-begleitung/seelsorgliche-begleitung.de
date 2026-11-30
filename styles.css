@@ -410,6 +410,9 @@ footer{background:var(--tinte);color:rgba(244,242,238,.78);padding:88px 0 40px;p
 .fuss-unten span:last-child a:first-child{margin-left:-8px}
 .fuss-mitte a{padding:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:rgba(244,242,238,.5)}
 .fuss-mitte a:hover{text-decoration-color:var(--gold)}
+.fuss-mitte a.erstellt-von{text-decoration:none;--ev-text:#fff;--ev-rand:rgba(244,242,238,.3);letter-spacing:.03em}
+.fuss-mitte a.erstellt-von b{border-bottom-color:rgba(244,242,238,.5)}
+.fuss-mitte a.erstellt-von:hover b{border-bottom-color:var(--gold)}
 
 /* ---------- Breitbild: Video über die volle Breite, Überschrift darauf */
 .breitbild{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:21/9;background:var(--tinte);isolation:isolate}
