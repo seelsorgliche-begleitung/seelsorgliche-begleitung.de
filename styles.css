@@ -208,6 +208,7 @@ html.ankunft .blende{visibility:visible;opacity:1;animation:blendeWeg .6s var(--
 .foto img{width:100%;height:100%;object-fit:cover}
 .bildseite:has(>.foto.ganz){min-height:0;align-self:center}
 .foto.ganz{position:relative;inset:auto}
+.js .foto.ganz.oeffnet img,.js .foto.ganz.oeffnet.da:hover img{transform:none}
 .js .foto.oeffnet.da:hover img{transform:scale(1.035)}
 .notiz{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:var(--r-s);padding:16px 20px;box-shadow:0 24px 48px -24px rgba(38,45,36,.4);display:flex;align-items:center;gap:14px;max-width:290px;z-index:2}
 .notiz .ic{width:30px;height:30px;color:var(--salbei)}
@@ -413,7 +414,7 @@ footer{background:var(--tinte);color:rgba(244,242,238,.78);padding:88px 0 40px;p
 .fuss-mitte a{padding:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:rgba(244,242,238,.5)}
 .fuss-mitte a:hover{text-decoration-color:var(--gold)}
 .fuss-mitte a.erstellt-von{text-decoration:none;--ev-text:#fff;--ev-rand:rgba(244,242,238,.3);letter-spacing:.03em}
-.fuss-mitte a.erstellt-von b{border-bottom-color:rgba(244,242,238,.5)}
+.fuss-mitte a.erstellt-von b{border-bottom:1px solid rgba(244,242,238,.5)}
 .fuss-mitte a.erstellt-von:hover b{border-bottom-color:var(--gold)}
 
 /* ---------- Breitbild: Video über die volle Breite, Überschrift darauf */
