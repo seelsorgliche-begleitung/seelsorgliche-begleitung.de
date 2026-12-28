@@ -240,6 +240,8 @@ html.ankunft .blende{visibility:visible;opacity:1;animation:blendeWeg .6s var(--
 .bildseite{position:relative;min-height:500px}
 .foto{border-radius:var(--r);overflow:hidden;background:var(--creme-2);position:absolute;inset:0}
 .foto img{width:100%;height:100%;object-fit:cover}
+.bildseite:has(>.foto.ganz){min-height:0;align-self:center}
+.foto.ganz{position:relative;inset:auto}
 .js .foto.oeffnet.da:hover img{transform:scale(1.035)}
 .notiz{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:var(--r-s);padding:16px 20px;box-shadow:0 24px 48px -24px rgba(38,45,36,.4);display:flex;align-items:center;gap:14px;max-width:290px;z-index:2}
 .notiz .ic{width:30px;height:30px;color:var(--salbei)}
@@ -743,7 +745,7 @@ header .marke b small{display:block;font:300 14px/1.2 var(--sans);letter-spacing
 
 <section id="begleitung" data-punkt="Begleitung" class="weiss">
   <div class="wrap duo rechts">
-    <div class="bildseite"><div class="foto hoch oeffnet"><img src="/assets/img/brigitte-portrait.webp" srcset="/assets/img/brigitte-portrait-800.webp 800w, /assets/img/brigitte-portrait.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Brigitte Seelau, Seelsorgliche Begleitung — Amedea Praxis, Thaining" loading=lazy style="object-position:50% 20%" width="2000" height="1881"></div><div class="notiz rev v2"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic " width="24" height="24"><path d="M12 20s-7.5-4.5-7.5-10A4 4 0 0 1 12 7.5 4 4 0 0 1 19.5 10c0 5.5-7.5 10-7.5 10z"/></svg><div><b>Brigitte Seelau</b><span>Seelsorgliche Begleitung</span></div></div></div>
+    <div class="bildseite"><div class="foto ganz oeffnet" style="aspect-ratio:2000/1881"><img src="/assets/img/brigitte-portrait.webp" srcset="/assets/img/brigitte-portrait-800.webp 800w, /assets/img/brigitte-portrait.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Brigitte Seelau, Seelsorgliche Begleitung — Amedea Praxis, Thaining" loading=lazy style="object-position:50% 20%" width="2000" height="1881"></div><div class="notiz rev v2"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic " width="24" height="24"><path d="M12 20s-7.5-4.5-7.5-10A4 4 0 0 1 12 7.5 4 4 0 0 1 19.5 10c0 5.5-7.5 10-7.5 10z"/></svg><div><b>Brigitte Seelau</b><span>Seelsorgliche Begleitung</span></div></div></div>
     <div class="rev">
       <span class="kicker">Meine Form der Begleitung</span>
       <h2 class="worte">Ich höre zu, stelle Fragen und begleite dich dabei, deine eigenen stimmigen Antworten zu&nbsp;entdecken.</h2>
@@ -779,7 +781,7 @@ header .marke b small{display:block;font:300 14px/1.2 var(--sans);letter-spacing
 
 <section id="ueber-mich" data-punkt="Über mich">
   <div class="wrap duo">
-    <div class="bildseite"><div class="foto quer oeffnet"><img src="/assets/img/brigitte-nachdenklich.webp" srcset="/assets/img/brigitte-nachdenklich-800.webp 800w, /assets/img/brigitte-nachdenklich.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Brigitte Seelau im Gesprächsraum — Seelsorgliche Begleitung, Thaining" loading=lazy style="object-position:50% 30%" width="2000" height="1359"></div></div>
+    <div class="bildseite"><div class="foto ganz oeffnet" style="aspect-ratio:2000/1359"><img src="/assets/img/brigitte-nachdenklich.webp" srcset="/assets/img/brigitte-nachdenklich-800.webp 800w, /assets/img/brigitte-nachdenklich.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Brigitte Seelau im Gesprächsraum — Seelsorgliche Begleitung, Thaining" loading=lazy style="object-position:50% 30%" width="2000" height="1359"></div></div>
     <div class="rev">
       <span class="kicker">Über mich</span>
       <h2 class="worte">Menschen in besonderen Lebensphasen zu begleiten, ist für mich mehr als eine&nbsp;Aufgabe.</h2>
